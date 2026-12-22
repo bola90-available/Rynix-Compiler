@@ -1,6 +1,6 @@
 # Rynix Compiler (Group 30)
 
-A third-year project at Ain Shams University for the Compilers course — a compiler for the Rynix programming language.
+A third-year project in the Computer Science Department at Ain Shams University for the Compilers course — a compiler for the Rynix programming language.
 
 ## What this project does
 
