@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace JASON_Compiler
+namespace Rynix_Compiler
 {
     public partial class Form1 : Form
     {
@@ -24,7 +24,7 @@ namespace JASON_Compiler
             treeView1.Nodes.Clear();
             //string Code=textBox1.Text.ToLower();
             string Code = textBox1.Text;
-            JASON_Compiler.Start_Compiling(Code);
+            Rynix_Compiler.Start_Compiling(Code);
             PrintTokens();
          //   PrintLexemes();
             PrintParseTree();
@@ -32,15 +32,15 @@ namespace JASON_Compiler
         }
         void PrintTokens()
         {
-            for (int i = 0; i < JASON_Compiler.Jason_Scanner.Tokens.Count; i++)
+            for (int i = 0; i < Rynix_Compiler.Jason_Scanner.Tokens.Count; i++)
             {
-               dataGridView1.Rows.Add(JASON_Compiler.Jason_Scanner.Tokens.ElementAt(i).lex, JASON_Compiler.Jason_Scanner.Tokens.ElementAt(i).token_type);
+               dataGridView1.Rows.Add(Rynix_Compiler.Jason_Scanner.Tokens.ElementAt(i).lex, Rynix_Compiler.Jason_Scanner.Tokens.ElementAt(i).token_type);
             }
         }
 
         void PrintParseTree()
         {
-            treeView1.Nodes.Add(Parser.PrintParseTree(JASON_Compiler.treeroot));
+            treeView1.Nodes.Add(Parser.PrintParseTree(Rynix_Compiler.treeroot));
             treeView1.ExpandAll();
             if (treeView1.Nodes.Count > 0)
                 treeView1.TopNode = treeView1.Nodes[0];
@@ -68,7 +68,7 @@ namespace JASON_Compiler
         {
             textBox1.Text = "";
             textBox2.Text = "";
-            JASON_Compiler.TokenStream.Clear();
+            Rynix_Compiler.TokenStream.Clear();
             dataGridView1.Rows.Clear();
             treeView1.Nodes.Clear();
             Errors.Error_List.Clear();
@@ -80,9 +80,9 @@ namespace JASON_Compiler
         }
         /*  void PrintLexemes()
 {
-for (int i = 0; i < JASON_Compiler.Lexemes.Count; i++)
+for (int i = 0; i < Rynix_Compiler.Lexemes.Count; i++)
 {
-textBox2.Text += JASON_Compiler.Lexemes.ElementAt(i);
+textBox2.Text += Rynix_Compiler.Lexemes.ElementAt(i);
 textBox2.Text += Environment.NewLine;
 }
 }*/

@@ -1,6 +1,6 @@
 # Rynix Compiler (Group 30)
 
-A compiler project for the Rynix programming language, supervised by **Dr. Menna ElKholy**.
+A third-year project at Ain Shams University for the Compilers course — a compiler for the Rynix programming language.
 
 ## What this project does
 
@@ -9,7 +9,7 @@ You type or load Rynix code in the desktop app, and the compiler runs three stag
 2. **Parser** – checks if the tokens follow the Rynix grammar rules and builds a parse tree.
 3. **Semantic Analyzer** – checks that the code makes logical sense (declared variables, matching types, scopes, function arguments, and return types) and reports any errors.
 
-## Who did what and when
+## Who did what
 
 - **Milestone 1 – Scanner**
   - What it does: Tokenizes Rynix source code.
@@ -25,6 +25,6 @@ You type or load Rynix code in the desktop app, and the compiler runs three stag
 
 ## Project contents
 
-- `JASON_Compiler/` – C# Windows Forms compiler source code (Scanner, Parser, Semantic Analyzer, and UI).
+- `Rynix_Compiler/` – C# Windows Forms compiler source code (Scanner, Parser, Semantic Analyzer, and UI).
 - `TestPrograms/` – Sample Rynix programs for testing.
-- `JASON_Compiler.sln` – Visual Studio solution file.
+- `Rynix_Compiler.sln` – Visual Studio solution file.

@@ -1,4 +1,4 @@
-﻿
+
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,7 +11,7 @@ public enum Token_Class
     StringLiteral, CharacterLiteral, DataType,
     BooleanLiteral, Operator, RangeOperator, Delimiter, NullLiteral
 }
-namespace JASON_Compiler
+namespace Rynix_Compiler
 {
 
 
@@ -291,7 +291,7 @@ namespace JASON_Compiler
                 }
             }
 
-            JASON_Compiler.TokenStream = Tokens;
+            Rynix_Compiler.TokenStream = Tokens;
         }
         void FindTokenClass(string Lex)
         {

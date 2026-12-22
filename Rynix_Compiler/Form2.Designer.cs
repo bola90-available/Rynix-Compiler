@@ -1,4 +1,4 @@
-﻿namespace JASON_Compiler
+namespace Rynix_Compiler
 {
     partial class Form2
     {

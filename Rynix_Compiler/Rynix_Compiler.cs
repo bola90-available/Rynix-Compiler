@@ -1,12 +1,12 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace JASON_Compiler
+namespace Rynix_Compiler
 {
-    public static class JASON_Compiler
+    public static class Rynix_Compiler
     {
         public static Scanner Jason_Scanner = new Scanner();
         public static Parser Jason_Parser = new Parser();

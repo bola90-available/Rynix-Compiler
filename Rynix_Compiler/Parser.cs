@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace JASON_Compiler
+namespace Rynix_Compiler
 {
     public class Node
     {

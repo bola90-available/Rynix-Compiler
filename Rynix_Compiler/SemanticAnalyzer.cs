@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace JASON_Compiler
+namespace Rynix_Compiler
 {
     public class Symbol
     {
