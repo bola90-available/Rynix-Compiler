@@ -1,0 +1,6 @@
+fun main(): Void {
+var x: Int =
+if x > { print(x) }
+var y: Int = 5
+while y < 10 print(y) }
+}

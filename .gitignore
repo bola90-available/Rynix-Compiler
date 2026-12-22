@@ -1,0 +1,14 @@
+# Visual Studio / C# build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Course materials (lectures and labs)
+Labs/
+Lectures/
+
+# Empty placeholder file
+Group30 milestone1.pdf

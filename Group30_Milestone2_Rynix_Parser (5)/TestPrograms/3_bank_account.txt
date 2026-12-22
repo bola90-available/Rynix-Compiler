@@ -1,0 +1,37 @@
+class BankAccount {
+var owner: String
+var balance: Float
+init(name: String, amount: Float) {
+owner = name
+balance = amount
+}
+fun deposit(value: Float): Void {
+balance = balance + value
+}
+fun withdraw(value: Float): Bool {
+if value <= balance {
+balance = balance - value
+return true
+}
+return false
+}
+}
+fun main(): Void {
+print("Enter your name:")
+var name: String = input()
+var account = new BankAccount(name,1000.0)
+for i in 1..5 {
+account.deposit(100.0)
+}
+var success: Bool = account.withdraw(250.0)
+if success {
+print("Transaction completed")
+}
+else {
+print("Not enough balance")
+}
+while account.balance < 2000 {
+account.deposit(50.0)
+}
+print(account.balance)
+}

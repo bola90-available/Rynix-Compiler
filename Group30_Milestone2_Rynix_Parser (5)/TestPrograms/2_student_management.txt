@@ -1,0 +1,25 @@
+class Student {
+var name: String
+var grade: Int
+init(n: String, g: Int) {
+name = n
+grade = g
+}
+fun display(): Void {
+print(name)
+print(grade)
+}
+}
+fun main(): Void {
+var students: Array<Student>
+var s1 = new Student("Ali",90)
+var s2 = new Student("Sara",85)
+s1.display()
+s2.display()
+if s1.grade > s2.grade {
+print("Ali has higher grade")
+}
+else {
+print("Sara has higher grade")
+}
+}

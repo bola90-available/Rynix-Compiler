@@ -1,0 +1,20 @@
+fun add(a: Int, b: Int): Int {
+return a + b
+}
+fun subtract(a: Int, b: Int): Int {
+return a - b
+}
+fun main(): Void {
+var x: Int = 20
+var y: Int = 5
+var sum: Int = add(x,y)
+var difference: Int = subtract(x,y)
+print(sum)
+print(difference)
+if sum > difference {
+print("Addition is larger")
+}
+else {
+print("Subtraction is larger")
+}
+}
