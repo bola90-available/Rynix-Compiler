@@ -28,5 +28,3 @@ You type or load Rynix code in the desktop app, and the compiler runs three stag
 ## Project contents
 
 - `Group30_Milestone2_Rynix_Parser (5)/` – The Visual Studio C# Windows Forms project and test programs (`TestPrograms/`).
-- `Group30 Milestone2.pdf` – Milestone 2 report.
-- `Group30 Milestone3.pdf` – Milestone 3 report.

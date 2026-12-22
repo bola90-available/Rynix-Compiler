@@ -10,5 +10,5 @@ obj/
 Labs/
 Lectures/
 
-# Empty placeholder file
-Group30 milestone1.pdf
+# Empty placeholder file and PDF reports
+*.pdf
