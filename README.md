@@ -13,8 +13,7 @@ You type or load Rynix code in the desktop app, and the compiler runs three stag
 
 - **Milestone 1 – Scanner**
   - What it does: Tokenizes Rynix source code.
-  - Done by: *(not listed — Milestone 1 PDF was empty)*
-  - Date: *(not listed)*
+  - Done by: **Maria Hany** & **Youssef Hany Barakat**
 
 - **Milestone 2 – Rynix Parser**
   - What it does: Defines the Rynix grammar and builds the parse tree.
