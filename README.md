@@ -27,4 +27,6 @@ You type or load Rynix code in the desktop app, and the compiler runs three stag
 
 ## Project contents
 
-- `Group30_Milestone2_Rynix_Parser (5)/` – The Visual Studio C# Windows Forms project and test programs (`TestPrograms/`).
+- `JASON_Compiler/` – C# Windows Forms compiler source code (Scanner, Parser, Semantic Analyzer, and UI).
+- `TestPrograms/` – Sample Rynix programs for testing.
+- `JASON_Compiler.sln` – Visual Studio solution file.
