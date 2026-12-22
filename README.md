@@ -18,12 +18,10 @@ You type or load Rynix code in the desktop app, and the compiler runs three stag
 - **Milestone 2 – Rynix Parser**
   - What it does: Defines the Rynix grammar and builds the parse tree.
   - Done by: **Amr Ayman Hafiz** & **Sarah Ahmed Elsayed**
-  - Date: December 6, 2026
 
 - **Milestone 3 – Rynix Semantic Analyzer**
   - What it does: Checks scopes, types, declarations, conditions, functions, and expressions using a symbol table.
   - Done by: **Elina Maged Samir** & **Bola Nagy Farid**
-  - Date: December 21, 2026
 
 ## Project contents
 
